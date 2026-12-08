@@ -10,14 +10,11 @@ const style = StyleSheet.create({
     marginTop: 30,
     borderWidth: 1.5,
     borderColor: "#A78BFA",
-    width: "90%",
-    paddingVertical: 2,
+    width: "90%"
   },
   command: {
     flexDirection: "row",
     justifyContent: "space-between",
-    alignItems: "center",
-    paddingHorizontal: 5,
     width: "100%"
   }
 });
