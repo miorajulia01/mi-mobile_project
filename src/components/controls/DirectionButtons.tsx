@@ -1,12 +1,20 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 const style = StyleSheet.create({
+  padContainer: {
+    width: 140,
+    height: 140,
+    position: "relative"
+  },
+
   VerticalDirection: {
     width: 20,
     height: 60,
     borderWidth: 1,
     borderColor: "black",
     position: "absolute",
+    alignItems: "center",
+    justifyContent: "center",
   },
   HorizontalDirection: {
     width: 60,
@@ -14,6 +22,8 @@ const style = StyleSheet.create({
     borderWidth: 1,
     borderBlockColor: "black",
     position: "absolute",
+    alignItems: "center",
+    justifyContent: "center",
   },
 });
 
