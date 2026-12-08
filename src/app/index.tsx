@@ -13,7 +13,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#DDF3FF",
     flex: 1,
     alignItems: "center",
-    justifyContent: "center",
+    justifyContent: "flex-start",
+    paddingTop: 24,
     width: "100%",
     height: "100%"
   },

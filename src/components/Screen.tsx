@@ -1,17 +1,25 @@
-import { View, Text, Pressable, StyleSheet  } from "react-native";
+import { View, StyleSheet  } from "react-native";
 
 
 const style = StyleSheet.create({
     screen: {
+        marginTop: 5,
         backgroundColor: 'black',
-        flex: 1,
-        alignItems: 'center'
+        display: 'flex',
+        justifyContent: 'center',
+        width: "85%",
+        aspectRatio: 1.2,
+        borderWidth: 10,
+        borderColor: "#A78BFA", 
+        borderStyle: "solid",
+        borderRadius: 12
     }
-
 })
 
 export default function Screen (){
     return(
-        <View style={style.screen}></View>
+        <View style={style.screen}>
+
+        </View>
     )
 }
