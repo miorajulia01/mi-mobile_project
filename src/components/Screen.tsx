@@ -8,7 +8,7 @@ const style = StyleSheet.create({
         display: 'flex',
         justifyContent: 'center',
         width: "80%",
-        aspectRatio: 1.5,
+        aspectRatio: 1.2,
         borderWidth: 10,
         borderColor: "#A78BFA", 
         borderStyle: "solid",

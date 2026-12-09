@@ -1,19 +1,18 @@
 import { View, StyleSheet } from "react-native";
 import DirectionButtons from "./DirectionButtons";
 import ActionsButtons from "./ActionsButtons";
+import MenuButtons from "./MenuButtons";
 
 const style = StyleSheet.create({
   control: {
-    //flex: 1,
+    flexDirection: "column",
     justifyContent: "space-between",
     alignItems: "center",
     display: "flex",
-    marginTop: 30,
-    borderWidth: 1.5,
-    borderColor: "#A78BFA",
-    width: "85%",
-    paddingHorizontal: 6,
-    paddingVertical: 8
+    marginTop: 40,
+    width: "90%",
+    height: "auto",
+    gap: 45
   },
   command: {
     flexDirection: "row",
@@ -24,10 +23,8 @@ const style = StyleSheet.create({
     flexDirection: "column",
     justifyContent: "center",
     alignItems: "center",
-    borderWidth: 1,
-    borderColor: "black",
-    width: "50%",
-    height: "20%"
+    width: "80%",
+    height: "50%"
   }
 });
 
@@ -38,7 +35,9 @@ const Controls = () => {
         <DirectionButtons />
         <ActionsButtons />
       </View>
-      <View style={style.menu}></View>
+      <View style={style.menu}>
+        <MenuButtons />
+      </View>
     </View>
   );
 };

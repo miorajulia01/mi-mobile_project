@@ -2,13 +2,13 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 
 const style = StyleSheet.create({
   padContainer: {
-    width: 138,
-    height: 138,
+    width: 168,
+    height: 168,
     position: "relative",
   },
   VerticalDirection: {
-    width: 42,
-    height: 48,
+    width: 52,
+    height: 58,
     borderWidth: 3,
     borderColor: "#8B5CF6",
     backgroundColor: "#DDD6FE",
@@ -18,8 +18,8 @@ const style = StyleSheet.create({
     justifyContent: "center",
   },
   HorizontalDirection: {
-    width: 48,
-    height: 42,
+    width: 58,
+    height: 52,
     borderWidth: 3,
     borderColor: "#8B5CF6",
     backgroundColor: "#DDD6FE",
@@ -37,16 +37,16 @@ const style = StyleSheet.create({
 
 const DirectionButtons = () => (
   <View style={style.padContainer}>
-    <Pressable style={{ ...style.VerticalDirection, top: 0, left: 48 }}>
+    <Pressable style={{ ...style.VerticalDirection, top: 0, left: 58 }}>
       <Text style={style.label}>⬆️</Text>
     </Pressable>
-    <Pressable style={{ ...style.HorizontalDirection, top: 48, left: 0 }}>
+    <Pressable style={{ ...style.HorizontalDirection, top: 58, left: 0 }}>
       <Text style={style.label}>⬅️</Text>
     </Pressable>
-    <Pressable style={{ ...style.HorizontalDirection, top: 48, left: 90 }}>
+    <Pressable style={{ ...style.HorizontalDirection, top: 58, left: 110 }}>
       <Text style={style.label}>➡️</Text>
     </Pressable>
-    <Pressable style={{ ...style.VerticalDirection, top: 90, left: 48 }}>
+    <Pressable style={{ ...style.VerticalDirection, top: 110, left: 58 }}>
       <Text style={style.label}>⬇️</Text>
     </Pressable>
   </View>

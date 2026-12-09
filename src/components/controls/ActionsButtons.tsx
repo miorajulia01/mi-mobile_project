@@ -2,21 +2,19 @@ import { View, Pressable, Text, StyleSheet } from "react-native";
 
 const style = StyleSheet.create({
   action: {
-    width: "40%",
+    width: "50%",
     aspectRatio: 1,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
     gap: 8,
-    borderWidth: 1,
-    borderColor: "black",
     position: "relative",
     right: 0
   },
   btn: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
+    width: 60,
+    height: 60,
+    borderRadius: 30,
     borderWidth: 3,
     backgroundColor: "#ee90c1",
     borderColor: "#A78BFA",
@@ -25,13 +23,13 @@ const style = StyleSheet.create({
     elevation: 2,
   },
   btnA: {
-    marginBottom: 18,
+    marginBottom: 32,
   },
   btnB: {
-    marginTop: 18,
+    marginTop: 32,
   },
   label: {
-    fontSize: 14,
+    fontSize: 24,
     fontWeight: "bold",
     color: "#5B4B8A",
   },
