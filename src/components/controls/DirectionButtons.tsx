@@ -29,7 +29,7 @@ const style = StyleSheet.create({
     justifyContent: "center",
   },
   label: {
-    fontSize: 30,
+    fontSize: 50,
     fontWeight: "bold",
     color: "#4C1D95",
   },
@@ -38,16 +38,16 @@ const style = StyleSheet.create({
 const DirectionButtons = () => (
   <View style={style.padContainer}>
     <Pressable style={{ ...style.VerticalDirection, top: 0, left: 58 }}>
-      <Text style={style.label}>⬆️</Text>
+      <Text style={style.label}>↑</Text>
     </Pressable>
     <Pressable style={{ ...style.HorizontalDirection, top: 58, left: 0 }}>
-      <Text style={style.label}>⬅️</Text>
+      <Text style={style.label}>←</Text>
     </Pressable>
     <Pressable style={{ ...style.HorizontalDirection, top: 58, left: 110 }}>
-      <Text style={style.label}>➡️</Text>
+      <Text style={style.label}>→</Text>
     </Pressable>
     <Pressable style={{ ...style.VerticalDirection, top: 110, left: 58 }}>
-      <Text style={style.label}>⬇️</Text>
+      <Text style={style.label}>↓</Text>
     </Pressable>
   </View>
 );
